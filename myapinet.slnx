@@ -1,0 +1,23 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/context/">
+    <Project Path="src/context/DataContext/DataContext.csproj" />
+  </Folder>
+  <Folder Name="/src/core/">
+    <Project Path="src/core/Core.Application/Core.Application.csproj" />
+    <Project Path="src/core/Core.Domain/Core.Domain.csproj" />
+    <Project Path="src/core/Core.Infrastructure/Core.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/services/" />
+  <Folder Name="/src/services/authentication/">
+    <Project Path="src/services/authentication/Authentication.Api/Authentication.Api.csproj" />
+    <Project Path="src/services/authentication/Authentication.Application/Authentication.Application.csproj" />
+    <Project Path="src/services/authentication/Authentication.Domain/Authentication.Domain.csproj" />
+    <Project Path="src/services/authentication/Authentication.Infrastructure/Authentication.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/tests/" />
+  <Folder Name="/src/tests/authentication/">
+    <Project Path="src/tests/authentication/Authentication.IntegrationTests/Authentication.IntegrationTests.csproj" />
+    <Project Path="src/tests/authentication/Authentication.UnitTests/Authentication.UnitTests.csproj" />
+  </Folder>
+</Solution>

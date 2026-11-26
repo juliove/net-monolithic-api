@@ -1,0 +1,26 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/src/context/DataContext/bin/Debug/net10.0
+/src/context/DataContext/obj
+/src/core/Core.Application/bin/Debug/net10.0
+/src/core/Core.Application/obj
+/src/core/Core.Domain/bin/Debug/net10.0
+/src/core/Core.Domain/obj
+/src/core/Core.Infrastructure/bin/Debug/net10.0
+/src/core/Core.Infrastructure/obj
+/src/services/authentication/Authentication.Api/bin/Debug/net10.0
+/src/services/authentication/Authentication.Api/obj
+/src/services/authentication/Authentication.Application/bin/Debug/net10.0
+/src/services/authentication/Authentication.Application/obj
+/src/services/authentication/Authentication.Domain/bin/Debug/net10.0
+/src/services/authentication/Authentication.Domain/obj
+/src/services/authentication/Authentication.Infrastructure/obj
+/src/services/authentication/Authentication.Infrastructure/bin/Debug/net10.0
+/src/tests/authentication/Authentication.IntegrationTests/bin/Debug/net10.0
+/src/tests/authentication/Authentication.IntegrationTests/obj
+/src/tests/authentication/Authentication.UnitTests/obj
+/src/tests/authentication/Authentication.UnitTests/bin/Debug/net10.0
+/.vs
+/src/services/authentication/Authentication.Api/appsettings.json
